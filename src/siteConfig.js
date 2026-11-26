@@ -19,7 +19,7 @@ export const siteConfig = {
   // 1. SEO & METADATA
   // =========================================================================
   seo: {
-    title: 'Mozzie Roofing Australia | Your Roof. Your Home. Perfected.',
+    title: 'Roofing Australia | Your Roof. Your Home. Perfected.',
     description:
       'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across Australia. Honest quotes and lasting craftsmanship—every time.',
   },
@@ -46,9 +46,9 @@ export const siteConfig = {
   // 3. BRAND & CONTACT DETAILS
   // =========================================================================
   brand: {
-    name: 'Mozzie Roofing Australia',
-    shortName: 'Mozzie Roofing',
-    tagline: 'Mozzie Roofing Australia • Est. 2022',
+    name: 'Roofing Australia',
+    shortName: 'Roofing Australia',
+    tagline: 'Roofing Australia',
     logoPath: '/assets/logo.png',
     phoneDisplay: '+61 000 000 000',
     phoneHref: 'tel:+61000000000',
@@ -102,7 +102,7 @@ export const siteConfig = {
   // 7. WHY CHOOSE US
   // =========================================================================
   whyChooseUs: {
-    eyebrow: 'The Mozzie Difference',
+    eyebrow: 'The Roofing Australia Difference',
     heading: 'Roofing Expertise, Without The Runaround.',
     subheadline:
       'A straightforward, dependable approach to every roof and building project we take on.',
@@ -326,7 +326,7 @@ export const siteConfig = {
       },
       {
         q: 'Can you also take care of building work and interior refits?',
-        a: 'Yes. Alongside roofing, Mozzie Roofing Australia carries out general building work, painting and decorating, and full interior refits.',
+        a: 'Yes. Alongside roofing, Roofing Australia carries out general building work, painting and decorating, and full interior refits.',
       },
       {
         q: 'Are your quotes free and without obligation?',
@@ -359,7 +359,7 @@ export const siteConfig = {
       'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80',
     imageAlt: 'Tiled roof',
     description:
-      'Mozzie Roofing Australia — trusted Australian roofing, building, and interior refit specialists.',
+      'Roofing Australia — trusted Australian roofing, building, and interior refit specialists.',
     links: [
       { label: 'Home', href: '#top' },
       { label: 'Services', href: '#services' },
